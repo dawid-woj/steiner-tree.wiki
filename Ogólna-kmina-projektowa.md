@@ -38,7 +38,7 @@
     - wykorzystuje moduł algorytmu Dijkstry
     - wykorzystuje moduł algorytmu MST
 
-[[https://github.com/dawid-woj/steiner-tree/projekt/zarys-architektury.png|alt=zarys]]
+[[https://github.com/dawid-woj/steiner-tree/blob/master/projekt/zarys-architektury.png|alt=zarys]]
 
 ## _GraphStream_
 
